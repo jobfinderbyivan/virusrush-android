@@ -5,8 +5,8 @@ and every one has to go.
 
 This repository only hosts the Android installer. It contains no source code.
 
-This is an **early test version**. Some parts are not finished yet: the Rift
-and in-app purchases are coming in later updates.
+This is an **early test version**. Some parts are not finished yet: in-app
+purchases are coming in a later update.
 
 ## Install
 
