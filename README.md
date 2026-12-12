@@ -5,7 +5,7 @@ and every one has to go.
 
 This repository only hosts the Android installer. It contains no source code.
 
-This is an **early test version**. Some parts are not finished yet: in-app
+This is an **early test version**. It shows Google test ads, and in-app
 purchases are coming in a later update.
 
 ## Install
